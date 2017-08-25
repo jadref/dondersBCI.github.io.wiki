@@ -1,4 +1,4 @@
-#Project Description Wiki
+# Project Description Wiki
 
 This wiki is to store updated descriptions of the various research projects going on in the dondersBCI group. 
 
