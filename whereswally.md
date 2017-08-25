@@ -2,7 +2,7 @@
 We aim to observe the entire [observe-orientate-decide-act](https://en.wikipedia.org/wiki/OODA_loop) decision making loop in a simplified task using EEG with the aim of developing EEG based algorithms able to decode the different stages directly from EEG.
 
 To make the idea's concrete we will use the ['where's wally'](https://en.wikipedia.org/wiki/Where%27s_Wally%3F) style visual search task.
-![wheres wally](http://www.dafont.com/forum/attach/orig/2/1/214225.jpg)
+# ![wheres wally](http://www.dafont.com/forum/attach/orig/2/1/214225.jpg)
 
 For each stage of the OODA loop we will use a different sensory modality and EEG analysis technique.  The basic ideas are given here:
 1) *Observe*.  During this stage the user is looking round the scene aquiring information on what it contains.
@@ -48,5 +48,8 @@ The stimuli themselves are pretty simple, consisting of;
 * a screen containing a target search task, 
 * a visual indication of the home-location, with associated logic to ensure the user has their finger placed here while visually searching
 * a score indicator.  Score will be based on correct targets pressed, incorrect target pressed and time-to complete the search task
-
+* game logic -- to update the score, keep track of when all targets have been found, transition between game stages etc.
+* inter-search-screens screens to show between the search games.
+* annotations -- to send events to the EEG/EMG/EOG system
+ 
 
