@@ -2,7 +2,7 @@
 We aim to observe the entire [observe-orientate-decide-act](https://en.wikipedia.org/wiki/OODA_loop) decision making loop in a simplified task using EEG with the aim of developing EEG based algorithms able to decode the different stages directly from EEG.
 
 To make the idea's concrete we will use the ['where's wally'](https://en.wikipedia.org/wiki/Where%27s_Wally%3F) style visual search task.
-# ![wheres wally](http://www.dafont.com/forum/attach/orig/2/1/214225.jpg)
+#![wheres wally]#(#http://www.dafont.com/forum/attach/orig/2/1/214225.jpg)
 
 For each stage of the OODA loop we will use a different sensory modality and EEG analysis technique.  The basic ideas are given here:
 1) *Observe*.  During this stage the user is looking round the scene aquiring information on what it contains.
@@ -51,5 +51,20 @@ The stimuli themselves are pretty simple, consisting of;
 * game logic -- to update the score, keep track of when all targets have been found, transition between game stages etc.
 * inter-search-screens screens to show between the search games.
 * annotations -- to send events to the EEG/EMG/EOG system
- 
+
+# Stage 2: Hardware integration
+
+This experiment requires 4 different types of measurement hardware, i.e. touch-screen, eeg, eye-tracker, 3d-tracker.  These will need to be integrated and synchronized such that later they can be used as a combined data-set for cross-measurement analysis.  For the different measurement modalities there are different issues to address:
+
+0) EEG : This is already setup in the lab for recording EEG, EMG and EOG.  The stimulus software must be setup to ensure it sends sufficient events for annotation of this data.
+1) Touch screen:  This simply requires a translator to convert touch events (screen x/y coordinates) into events to be used to syncronize and annotate the EEG data via. buffer_bci event sending in the stimulus game application.
+2) Eye-tracker : This already has a 'buffer' interface for recording eye information.  What is required is a 'sync-pulse' sender to syncronize the eye-data with that from the EEG system, and to configure the systems to record correctly.  Again such a sync-generator is already available in the buffer-BCI.  Another concern with the eye-tracker which remains to be addressed however is it's use in combination with the touch-screen -- we need to setup and test this configuration to ensure the eye-tracker + touch-screen combo can be used together.
+3) 3d-finger tracker : This is the most unclear part of the experimental setup.  We require a system able to track the figure at relatively high resolution near the touch-screen.  Within the BCI lab there are a couple of possible options available, either a [leap-motion](https://www.leapmotion.com/), or a [kinect-3d](https://en.wikipedia.org/wiki/Kinect) camera or the [opto-track](http://tsgdoc.socsci.ru.nl/index.php?title=Optotrak) tracking system.  Of these we should probably start with the leap-motion as a buffer driver already exists and it is smallest and should work well with a touch screen.
+
+# Stage 3 : Pilot experiments
+
+When a complete hardware/software system has been developed and tested an initial EEG data-set will be gathered.  This should include a minimum of 5 subjects doing 30min-1hr of where's wally tasks.  After this data has been gathered an initial data-analysis will be performed to check for the existence of the expected brain signals, namely.
+1) Fixation locked analysis - locking at the 1000ms post fixation and splitting into fixatations on 'targets' vs. those on non-targets, this should show a target-dependent p300 response.
+2) Movement locked analysis - locking to the EMG identification of the start of the target-signaling movement, we expect to see a RP in the 1000ms before the movement, with associated ERD in the mu/beta ranges in the same time-range
+3) Trajectory analysis - cross-correlating between the low-frequency EEG (<3hz) and the 3d-fingertip trajectories we should be able to re-construct the finger-tip trajectories with reasonable accuracy after learning a convolutional filter.
 
