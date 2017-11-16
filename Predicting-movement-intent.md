@@ -161,3 +161,40 @@ The demo game will be implemented in Unity in order to polish up its appearance.
 Write up the results in a scientific paper.
 
 ☐ 4th deliverable: the paper is submitted to a scientific journal  by September 30, 2018.
+
+# References
+
+Bai, O., Mari, Z., Vorbach, S., & Hallett, M. (2005). Asymmetric spatiotemporal patterns of event-related 	desynchronization preceding voluntary sequential finger movements: a high-resolution EEG study. Clinical Neurophysiology, 116(5), 1213–1221. http://doi.org/10.1016/j.clinph.2005.01.006
+
+Bai, O., Rathi, V., Lin, P., Huang, D., Battapady, H., Fei, D. Y., … Hallett, M. (2011). Prediction of human voluntary 
+movement before it occurs. Clinical Neurophysiology, 122(2), 364–372. 	http://doi.org/10.1016/j.clinph.2010.07.010
+
+Blankertz, B., Dornhege, G., Krauledat, M., Kunzmann, V., Losch, F., Curio, G., & Müller, K.-R. (2006). The Berlin 	Brain-Computer Interface: Machine learning based detection of user specific brain states. Computer, 12(6), 581–607. Retrieved from http://eprints.pascal-network.org/archive/00002257/
+
+Kornhuber, H. H., & Deecke, L. (1965). Changes in the brain potential in voluntary movements and passive movements in man: Readiness potential and reafferent potentials. Pflugers Archiv Fur Die Gesamte 	Physiologie Des Menschen Und Der Tiere, 284, 1–17. http://doi.org/10.1007/s00424-016-1852-3
+
+Lew, E., Chavarriaga, R., Silvoni, S., & Millán, J. del R. (2012). Detection of self-paced reaching movement intention from EEG signals. Frontiers in Neuroengineering, 5(July), 13. http://doi.org/10.3389/fneng.2012.00013
+
+Libet, B., Gleason, C. a., Wright, E. W., & Pearl, D. K. (1983). Time of Conscious Intention To Act in Relation To 	Onset of Cerebral Activity (Readiness-Potential). Brain, 106(3), 623–642. http://doi.org/10.1093/brain/106.3.623
+
+Müller, G. R., Neuper, C., Rupp, R., Keinrath, C., Gerner, H. J., & Pfurtscheller, G. (2003). Event-related beta EEG 	changes during wrist movements induced by functional electrical stimulation of forearm muscles in man. Neuroscience Letters, 340(2), 143–147. http://doi.org/10.1016/S0304-3940(03)00019-3
+
+Muralidharan, A., Chae, J., & Taylor, D. M. (2011). Extracting attempted hand movements from eegs in people with complete hand paralysis following stroke. Frontiers in Neuroscience, (MAR). http://doi.org/10.3389/fnins.2011.00039
+
+Pfurtscheller, G., & Aranibar, A. (1979). Evaluation of event-related desynchronization (ERD) preceding and following voluntary self-paced movement. Electroencephalography and Clinical Neurophysiology, 46(2), 138–146. http://doi.org/10.1016/0013-4694(79)90063-4
+
+Popović, D. B. (2014). Advances in functional electrical stimulation (FES). Journal of Electromyography and Kinesiology, 24(6), 795–802. http://doi.org/10.1016/j.jelekin.2014.09.008
+
+Schneider, L., Houdayer, E., Bai, O., & Hallett, M. (2013). What We Think before a Voluntary Movement. Journal 	of Cognitive Neuroscience, 25(6), 822–829. http://doi.org/10.1162/jocn_a_00360
+
+Shibasaki, H. (2012). Cortical activities associated with voluntary movements and involuntary movements. Clinical Neurophysiology. http://doi.org/10.1016/j.clinph.2011.07.042
+
+Shibasaki, H., & Hallett, M. (2006). What is the Bereitschaftspotential? Clinical Neurophysiology. 	http://doi.org/10.1016/j.clinph.2006.04.025
+
+Soekadar, S. R., Birbaumer, N., Slutzky, M. W., & Cohen, L. G. (2015). Brain–machine interfaces in neurorehabilitation of stroke. Neurobiology of Disease, 83, 172–179. 	http://doi.org/10.1016/j.nbd.2014.11.025
+
+van Gerven, M., Farquhar, J., Schaefer, R., Vlek, R., Geuze, J., Nijholt, A., Desain, P. (2009). The brain-computer interface cycle. Journal of Neural Engineering, 6(4), 41001. http://doi.org/10.1088/1741-2560/6/4/041001
+
+Verbaarschot, C., Haselager, P., & Farquhar, J. (2016). Detecting traces of consciousness in the process of intending to act. Experimental brain research, 234(7), 1945-1956.
+
+Wolpaw, J. R., & Wolpaw, E. W. (2012). Brain-computer interfaces : principles and practice. Oxford University Press.
