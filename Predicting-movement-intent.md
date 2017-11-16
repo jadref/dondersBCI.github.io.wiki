@@ -130,36 +130,36 @@ The proposed project will take 12 months to complete. We start in October 2017 a
 
 In this stage we will be developing the demo game as described in Section 2.3. The first design will be using simple graphics only: the balloon will be represented by a circle and there will be no avatar graphics. This first version will be implemented in Matlab. The robot opponent tries to predict the participant’s movements based on their history of action times. Each time a participant could not move due to the robot, the time of the robot action + 2 secs is added to the current history of human action times. This is done in order to approximate the full distribution of human action times (not only the early part). The robot will draw a user-move time (t) from the current empirical distribution of user moves. Subsequently, some interval (for instance 1.5secs) is subtracted from t, in order to schedule the robot move just before the participant move. 
 A behavioural pilot (10 participants) will be performed to confirm that:
-o	movements are performed roughly between 5 and 10 secs after trial start
-o	movements are spontaneous: participants are not performing a stimulus-response task
-o	the game is fun
-o	the game is competitive: participants are trying to beat the computer
-o	the robot predictions are perceived as roughly accurate 
+* movements are performed roughly between 5 and 10 secs after trial start
+* movements are spontaneous: participants are not performing a stimulus-response task
+* the game is fun
+* the game is competitive: participants are trying to beat the computer
+* the robot predictions are perceived as roughly accurate 
 
 ☐ To deliver: a simple working version of the demo game in which the robot opponent predicts the players moves based on their history of action times. 
 
 ### Step 2: Gather brain data (November 2017 – December 2017)
 
 An EEG pilot (5 participants) using the simple demo game will be performed to confirm that there is:
-o	A clear RP and alpha/beta ERD in move data: from 2 secs prior to movement until movement onset
-o	No clear RP or alpha/beta ERD in non move data: baseline data (only the fixation cross is visible), pre-movement data (1 secs after the circle is visible until 4 secs prior to movement onset) and post-movement data (2 secs after movement until the end of the trial)
+* A clear RP and alpha/beta ERD in move data: from 2 secs prior to movement until movement onset
+* No clear RP or alpha/beta ERD in non move data: baseline data (only the fixation cross is visible), pre-movement data (1 secs after the circle is visible until 4 secs prior to movement onset) and post-movement data (2 secs after movement until the end of the trial)
 
 ☐ To deliver: an EEG data set of the demo game + ERP and ERD plot of the move and non move data of each participant.
 
 ### Step 3: EEG based prediction of movement intent (January 2018 – March 2018)
 
 Develop a full functioning BCI system:
-o	Train separate classifiers offline on move vs. non move data to detect the RP, alpha/beta ERD and EMG onset of individual participants. 
-o	Integrate the classifier output to generate a probabilistic estimate of the participant’s movement intention. Given probabilistic models and assuming (conditional) independence of the information sources this can be done with a simple [naive-bayes style](https://en.wikipedia.org/wiki/Naive_Bayes_classifier) output combination. 
-o	Implement an adaptive threshold for the RP and ERD classifiers in order to cope with train-test-transfer issues. Ideally this threshold should be optimised to hit a target False-positive-rate (FPR).  A simple way to do this is with an adaptive percential-filter (so the threshold is such that, say, 99% of predictions are below the threshold). 
+* Train separate classifiers offline on move vs. non move data to detect the RP, alpha/beta ERD and EMG onset of individual participants. 
+* Integrate the classifier output to generate a probabilistic estimate of the participant’s movement intention. Given probabilistic models and assuming (conditional) independence of the information sources this can be done with a simple [naive-bayes style](https://en.wikipedia.org/wiki/Naive_Bayes_classifier) output combination. 
+* Implement an adaptive threshold for the RP and ERD classifiers in order to cope with train-test-transfer issues. Ideally this threshold should be optimised to hit a target False-positive-rate (FPR).  A simple way to do this is with an adaptive percential-filter (so the threshold is such that, say, 99% of predictions are below the threshold). 
 
 ☐ 1st deliverable: A fully functioning version of the game, including all the bits to make the BCI system work, will be uploaded to the buffer-bci framework by April 1st, 2018. In theory, the BCI is able to predict movement intent prior to movement performance. Whether or not this is indeed the case, will be validated during later stages of this project. 
 
 Stage 3b: Set up the scientific experiment + find public events (January 2018 – February 2018)
 
 Improve the current implementation of the experiment based on previous experience. Make sure that:
-o	the expectation effect (CNV) in response to the FES stimuli is not biasing the classifier results
-o	there is sufficient non move data
+* the expectation effect (CNV) in response to the FES stimuli is not biasing the classifier results
+* there is sufficient non move data
 
 Decide where we want to demo our game. Decide to which conference we want to submit an abstract.
 
@@ -174,10 +174,10 @@ Test the full experiment with 25 participants.
 ### Stage 4b: Analyse (March 2018 – July 2018)
 
 Analyse the collected data. Analysis is focused on:
-o	intended/self-initiated movements are preceded with a clear RP and alpha/beta ERD
-o	unintended/FES-initiated movements are not preceded with a clear RP and alpha/beta ERD
-o	unclear/unclear movements are potentially preceded with an early RP and alpha/beta ERD
-o	the rate of intended movements is higher in the second stage of the experiment (testing) compared to the first (training)
+* intended/self-initiated movements are preceded with a clear RP and alpha/beta ERD
+* unintended/FES-initiated movements are not preceded with a clear RP and alpha/beta ERD
+* unclear/unclear movements are potentially preceded with an early RP and alpha/beta ERD
+* the rate of intended movements is higher in the second stage of the experiment (testing) compared to the first (training)
 
 ☐ To deliver: bullet-point style report of the main results of the scientific experiment. 
 
