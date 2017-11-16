@@ -124,7 +124,7 @@ Develop a full functioning BCI system:
 
 ☐ 1st deliverable: A fully functioning version of the game, including all the bits to make the BCI system work, will be uploaded to the buffer-bci framework by April 1st, 2018. In theory, the BCI is able to predict movement intent prior to movement performance. Whether or not this is indeed the case, will be validated during later stages of this project. 
 
-### Stage 3b: Set up the scientific experiment + find public events (January 2018 – February 2018)
+### Step 3b: Set up the scientific experiment + find public events (January 2018 – February 2018)
 
 Improve the current implementation of the experiment based on previous experience. Make sure that:
 * the expectation effect (CNV) in response to the FES stimuli is not biasing the classifier results
@@ -134,13 +134,13 @@ Decide where we want to demo our game. Decide to which conference we want to sub
 
 ☐ To deliver: working implementation of the scientific experiment (technical pilot has been done) + list of 3 target public events + one target conference.
 
-### Stage 4: Test the experiment (March 2018 – May 2018)
+### Step 4: Test the experiment (March 2018 – May 2018)
 
 Test the full experiment with 25 participants. 
 
 ☐ To deliver: EEG dataset of 25 participants.
 
-### Stage 4b: Analyse (March 2018 – July 2018)
+### Step 4b: Analyse (March 2018 – July 2018)
 
 Analyse the collected data. Analysis is focused on:
 * intended/self-initiated movements are preceded with a clear RP and alpha/beta ERD
@@ -150,13 +150,13 @@ Analyse the collected data. Analysis is focused on:
 
 ☐ To deliver: bullet-point style report of the main results of the scientific experiment. 
 
-### Stage 4c: Polishing the demo game (April 2018 – September 2018)
+### Step 4c: Polishing the demo game (April 2018 – September 2018)
 
 The demo game will be implemented in Unity in order to polish up its appearance. Special attention is paid to the underlying code. The code should be robust, annotated, efficient and fool proof. Include visualizations of the participant’s action distribution and their ERP and ERD signatures. Allow experimenter tunable settings for the EEG based predictions to try and move the relative prediction time. 
 
 ☐ 2nd and 3rd deliverable: September 30, 2018, the demo game is submitted (and possible tested at) 3 public events + the scientific research is submitted to a conference + a polished and fool-proof version of the demo game will be uploaded to the buffer-bci framework.  
 
-### Stage 5: Write up results (July 2018 – September 2018)
+### Step 5: Write up results (July 2018 – September 2018)
 
 Write up the results in a scientific paper.
 
