@@ -124,7 +124,7 @@ Develop a full functioning BCI system:
 
 ☐ 1st deliverable: A fully functioning version of the game, including all the bits to make the BCI system work, will be uploaded to the buffer-bci framework by April 1st, 2018. In theory, the BCI is able to predict movement intent prior to movement performance. Whether or not this is indeed the case, will be validated during later stages of this project. 
 
-Stage 3b: Set up the scientific experiment + find public events (January 2018 – February 2018)
+### Stage 3b: Set up the scientific experiment + find public events (January 2018 – February 2018)
 
 Improve the current implementation of the experiment based on previous experience. Make sure that:
 * the expectation effect (CNV) in response to the FES stimuli is not biasing the classifier results
