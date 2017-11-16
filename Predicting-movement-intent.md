@@ -1,7 +1,3 @@
-# Summary
-
-_Our goal is to identify brain activity patterns associated with consciously intending movement. In order to do this, we will develop a scientifically validated BCI system for the online prediction of movement intentions from brain signals. This system and the research results are then used to develop a demonstration for the general public to illustrate the connection between the signals generated in their brain and their physical movements in a simple but thought-provoking way. Both the scientific experiment and public demo are made as extensions of an existing open-source BCI development toolbox, allowing further development of these ideas in a collaborative fashion by both academics and the general developer community. This project will provide three distinct but interdependent deliverables: an academic paper, a public demo and open-source Brain-Computer Interfacing (BCI) development tools._
-
 # The idea
 
 Moving your body at will seems trivially easy. You probably do it all the time. You can knock on a table, stamp with your feet and flap your arms whenever you want to. But what mechanism enables you to initiate these movements? Moreover, how does this mechanism relate to your conscious experience of wanting to move? In this project, we investigate the relation between intending to move and the neural preparation for a voluntary movement. We aim to predict an intention to move before movement onset based on electroencephalogram (EEG) activity. These predictions will be fed back to a person using Brain-Computer Interfacing (BCI) techniques in order to investigate their awareness of intending to move at that moment in time. 
@@ -44,8 +40,6 @@ Through this demo we can also inform the general public about the techniques of 
 
 ![Figure 3. Schematic illustration of the BCI demo game. The player tries to beat a robot opponent. The game consists of several ‘days’ during which both the player and the robot can earn money. At the start of each day,  a balloon will be displayed. This balloon will grow over time. The bigger the balloon gets, the more money is inside of the balloon. Whoever breaks the balloon first, will get the money. Whoever has the biggest amount of money after a number of days, wins the game.](https://drive.google.com/uc?id=1WdRiS3I-8kO62TT81yUtedwGaNaH3vw-)
 
-Both our scientific experiment and public demo will be implemented as extensions to an existing open-source development toolbox. The toolbox that we will build upon is called [Buffer BCI](github.com/jadref/buffer_bci). Buffer BCI is a platform independent and language agnostic framework for building BCIs, developed by Dr. Jason Farquhar at the world leading Donders Institute in Nijmegen. The development of the Buffer BCI toolbox started in 2010 by the need for a simple open-source framework that provides the necessary building blocks for a BCI and is open to customization. Buffer BCI is based on a client-server architecture with multiple clients getting and putting data to a central data and events server. The server is based on a fieldtrip buffer specification for data access and storage (see www.fieldtripfoolbox.org). The framework is available for Mac, Linux, Windows and Android. Language bindings are provided for Matlab, Octave, Java, Python, C# and C. For Matlab, Octave, Python, and Java additional signal-analysis, classification and example demonstration BCIs are provided.
-
 ## Scientific experiment
 
 In a previous study, we developed a BCI, based on the methods used by Bai et al. (2011), that is able to predict movement intent based on the RP and alpha/beta ERD offline. In this project, we will optimize this BCI in order to perform real-time predictions of movement intent before or at the moment of movement performance. These predictions will be fed back to a person by means of Functional Electrical Stimulation (FES, explained in Section 3.3). In this way, the intended movement is performed whenever a prediction is made. With this setup, we will investigate whether a person is aware (or at what point they can be made aware) of their intention to move when movement preparation is detected in the brain. When participants want to move at the time of the forced movement, we expect to find a clearly visible RP and alpha/beta ERD prior to movement performance. When participants did not want to move at the time of the forced movement, we expect no or a weakly visible RP and alpha/beta ERD. 
@@ -82,6 +76,8 @@ Based on previous research, we expect the onset of the RP and alpha/beta ERD aro
 * Movement initiation is attributed to the participant himself
 * Can occur with random FES triggers, brain-based FES triggers (too late) and muscle-based FES triggers (on time)
 
+Both our scientific experiment and public demo will be implemented as extensions to an existing open-source development toolbox. The toolbox that we will build upon is called [Buffer BCI](github.com/jadref/buffer_bci). 
+
 # The schedule
 
 ## Deliverables
@@ -96,7 +92,7 @@ This project will result in 4 deliverables:
 
 The proposed project will take 12 months to complete. We start in October 2017 and finish by September 30st 2018. A schematic timeline of our project is provided in Table 1. A step-by-step planning is provided below. 
 
-![Table 1. Schematic project timeline](https://drive.google.com/uc?id=116OuKMbgX5pX3ZYoFLVxVpt2pvN1PyDyp)
+![Table 1. Schematic project timeline](https://drive.google.com/uc?id=16OuKMbgX5pX3ZYoFLVxVpt2pvN1PyDyp)
 
 ### Step 1: Build non-brain demo game (October 2017 – November 2017)
 
