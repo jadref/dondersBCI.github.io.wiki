@@ -44,6 +44,8 @@ Through this demo we can also inform the general public about the techniques of 
 
 ![Figure 3. Schematic illustration of the BCI demo game. The player tries to beat a robot opponent. The game consists of several ‘days’ during which both the player and the robot can earn money. At the start of each day,  a balloon will be displayed. This balloon will grow over time. The bigger the balloon gets, the more money is inside of the balloon. Whoever breaks the balloon first, will get the money. Whoever has the biggest amount of money after a number of days, wins the game.](https://drive.google.com/uc?id=1WdRiS3I-8kO62TT81yUtedwGaNaH3vw-)
 
+Both our scientific experiment and public demo will be implemented as extensions to an existing open-source development toolbox. The toolbox that we will build upon is called [Buffer BCI](github.com/jadref/buffer_bci). Buffer BCI is a platform independent and language agnostic framework for building BCIs, developed by Dr. Jason Farquhar at the world leading Donders Institute in Nijmegen. The development of the Buffer BCI toolbox started in 2010 by the need for a simple open-source framework that provides the necessary building blocks for a BCI and is open to customization. Buffer BCI is based on a client-server architecture with multiple clients getting and putting data to a central data and events server. The server is based on a fieldtrip buffer specification for data access and storage (see www.fieldtripfoolbox.org). The framework is available for Mac, Linux, Windows and Android. Language bindings are provided for Matlab, Octave, Java, Python, C# and C. For Matlab, Octave, Python, and Java additional signal-analysis, classification and example demonstration BCIs are provided.
+
 ## Scientific experiment
 
 In a previous study, we developed a BCI, based on the methods used by Bai et al. (2011), that is able to predict movement intent based on the RP and alpha/beta ERD offline. In this project, we will optimize this BCI in order to perform real-time predictions of movement intent before or at the moment of movement performance. These predictions will be fed back to a person by means of Functional Electrical Stimulation (FES, explained in Section 3.3). In this way, the intended movement is performed whenever a prediction is made. With this setup, we will investigate whether a person is aware (or at what point they can be made aware) of their intention to move when movement preparation is detected in the brain. When participants want to move at the time of the forced movement, we expect to find a clearly visible RP and alpha/beta ERD prior to movement performance. When participants did not want to move at the time of the forced movement, we expect no or a weakly visible RP and alpha/beta ERD. 
@@ -79,36 +81,6 @@ Based on previous research, we expect the onset of the RP and alpha/beta ERD aro
 * Movement is reported as intended
 * Movement initiation is attributed to the participant himself
 * Can occur with random FES triggers, brain-based FES triggers (too late) and muscle-based FES triggers (on time)
-
-# The materials
-
-## Open-source BCI development toolbox
-
-For our experiment and public demo, we will build a scientifically verified Brain-Computer Interfacing (BCI) system that is able to detect movement intent prior to movement performance based on brain signals (specifically the RP and ERD, as described in Section 2.2). A Brain-Computer Interface is a real-time system that can translate brain activity into control signals of external devices (Soekadar, Birbaumer, Slutzky, & Cohen, 2015). Neurophysiological signals from the brain are measured and used to make a direct online connection between the brain and a device such as a computer or a prosthetic device (van Gerven et al., 2009). This system can be used to replace, restore, enhance or improve neurophysiological activity in the brain (Wolpaw & Wolpaw, 2012). 
-
-Both our scientific experiment and public demo will be implemented as extensions to an existing open-source development toolbox. The toolbox that we will build upon is called Buffer BCI. Buffer BCI is a platform independent and language agnostic framework for building BCIs, developed by Dr. Jason Farquhar at the world leading Donders Institute in Nijmegen. The development of the Buffer BCI toolbox started in 2010 by the need for a simple open-source framework that provides the necessary building blocks for a BCI and is open to customization. Buffer BCI is based on a client-server architecture with multiple clients getting and putting data to a central data and events server. The server is based on a fieldtrip buffer specification for data access and storage (see www.fieldtripfoolbox.org). The framework is available for Mac, Linux, Windows and Android. Language bindings are provided for Matlab, Octave, Java, Python, C# and C. For Matlab, Octave, Python, and Java additional signal-analysis, classification and example demonstration BCIs are provided.
-
-The Buffer BCI provides the necessary building blocks to run a BCI:
-•	A server (i.e. the buffer) which serves as a central means of communication between the various clients
-•	A data-acquisition client which interfaces with the hardware to send data to the server
-•	An application client which does something with the received data (for instance, display the current EEG activity on a screen)
-
-Different clients may be written in different programming languages. As a developer, you are free to add whatever client you deem relevant. As a minimum requirement, many of the clients interfacing with the EEG hardware are written in Java. Therefore, a user will need a working Java run-time in order to use these devices (like the Muse or OpenBCI systems). 
-During this project the development of this toolbox will continue. Necessary pipelines will be tested and further improved. We aim for an Android implementation of our game to maximise non-academic use. 
-
-Buffer BCI can be downloaded from [this website](github.com/jadref/buffer_bci).
-
-## EEG
-
-Information processing in the central nervous system occurs, among other things, by electrical activity of the nerve cells. This continuous electrical activity of the brain, which is produced by the brain itself, can be measured and recorded by using electrodes. The result of such a measurement is called an ElectroEncephaloGram (or EEG, in short). In order to record the EEG, a cap (sort of bathing cap) will be put on a person’s head. On this cap a large amount of measuring electrodes will be attached. 
-
-In this project, we make use of the [Biosemi](www.biosemi.com) and [TMSI Mobita] (www.tmsi.com) systems. The Biosemi system is a very accurate and sensitive EEG device that uses conductive gel in order to decrease the resistance between the electrodes and the skin. Unfortunately, the Biosemi system is quite expensive and takes a lot of time to set up properly. For this reason, the Biosemi is an excellent option to use in our scientific experiments, but not for our demo. The Mobita is much less expensive than the Biosemi system, robust to inexperienced users and easy to set-up as it uses water for the connection between electrodes and the users skin. Thus, the Mobita will be used in our public demonstrations. The buffer_bci framework supports other cheap and commercial EEG systems like the [OpenBCI](www.openbci.com) and [Emotiv](www.emotiv.com) allowing users to select the device most suited to their needs and budget.
-
-## FES
-
-In nerve cells, information is coded and transmitted as a series of electrical impulses, called action potentials. These action potentials represent a brief change in a cell’s electric potential, of about 80 to 90 micro Volt. The number of action potentials that occur in a unit of time is proportional to the intensity of the transmitted signal. These action potentials are the reason for a muscle to contract. Through external electrical stimulation, action potentials can be artificially created in a certain group of nerve cells, which results in a controlled muscle contraction. Functional electrical stimulation (in short: FES) is such a stimulation technique.
-
-In this project, we make use of the [MOTIONSTIM 8] (www.medel-hamburg.de). This FES device applies very weak electrical currents through external electrodes that are applied on the skin of the hand and/of arm. These currents cause a short and fast movement of the wrist and hand. The most effective placement of the electrodes will be carefully determined prior to an experiment. After this, the correct level of stimulation will be individually determined. 
 
 # The schedule
 
