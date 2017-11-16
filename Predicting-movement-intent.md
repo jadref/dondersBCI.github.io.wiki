@@ -1,11 +1,3 @@
-
-***
-
-***
-
-***
-
-***
 # Summary
 
 _Our goal is to identify brain activity patterns associated with consciously intending movement. In order to do this, we will develop a scientifically validated BCI system for the online prediction of movement intentions from brain signals. This system and the research results are then used to develop a demonstration for the general public to illustrate the connection between the signals generated in their brain and their physical movements in a simple but thought-provoking way. Both the scientific experiment and public demo are made as extensions of an existing open-source BCI development toolbox, allowing further development of these ideas in a collaborative fashion by both academics and the general developer community. This project will provide three distinct but interdependent deliverables: an academic paper, a public demo and open-source Brain-Computer Interfacing (BCI) development tools._
@@ -28,16 +20,175 @@ When we move, imagine to move or observe movement in other people, specific part
 
 ![Figure 1. Schematic overview of the supplementary, premotor and primary motor cortex of the human brain](https://www.researchgate.net/profile/Janis_Daly/publication/224635326/figure/fig2/AS:302702602014721@1449181332228/Figure-21-The-major-cortical-regions-of-the-brain-over-which-EEG-electrodes-were-placed.png)
 
-The RP is a slow negative cortical potential that is known to build up over the motor cortex as early as 2 seconds prior to movement onset (see Figure 2A). It can be divided into two components: the early RP, characterized by a slow negative slope, starting from 2 seconds before voluntary movement onset in the pre-supplementary motor area (pre-SMA) and the late RP, characterized by a steeper negative slope lateralized over the primary motor area which starts around 400 milliseconds before voluntary movement (Kornhuber & Deecke, 1965; Shibasaki & Hallett, 2006).
+The RP is a slow negative cortical potential that is known to build up over the motor cortex as early as 2 seconds prior to movement onset (see Figure 2). It can be divided into two components: the early RP, characterized by a slow negative slope, starting from 2 seconds before voluntary movement onset in the pre-supplementary motor area (pre-SMA) and the late RP, characterized by a steeper negative slope lateralized over the primary motor area which starts around 400 milliseconds before voluntary movement (Kornhuber & Deecke, 1965; Shibasaki & Hallett, 2006).
 
-The ERD that is observed over the motor cortex indicates that the neurons in this part of the brain no longer fire in synchrony, leading to a decrease in neural activity across a specific frequency range (see Figure 2B). The frequency range in which this desynchronization is observed is called the alpha (8-12Hz) and beta (13-30Hz) bands. This alpha/beta ERD occurs around 1.5 - 2 seconds prior to movement onset and starts bilaterally over the motor cortex (Pfurtscheller & Aranibar, 1979). The beta ERD has been found to be contralateral prior to dominant hand movement as opposed to bilateral prior to non-dominant hand movement (Bai, Mari, Vorbach, & Hallett, 2005). These neural signals are typically not seen before movement onset when the movement was passive or involuntary (Müller et al., 2003; Shibasaki & Hallett, 2006).
+The ERD that is observed over the motor cortex indicates that the neurons in this part of the brain no longer fire in synchrony, leading to a decrease in neural activity across a specific frequency range (see Figure 2). The frequency range in which this desynchronization is observed is called the alpha (8-12Hz) and beta (13-30Hz) bands. This alpha/beta ERD occurs around 1.5 - 2 seconds prior to movement onset and starts bilaterally over the motor cortex (Pfurtscheller & Aranibar, 1979). The beta ERD has been found to be contralateral prior to dominant hand movement as opposed to bilateral prior to non-dominant hand movement (Bai, Mari, Vorbach, & Hallett, 2005). These neural signals are typically not seen before movement onset when the movement was passive or involuntary (Müller et al., 2003; Shibasaki & Hallett, 2006).
 
 Both the RP and ERD have been used to predict movement onset on a single trial level (Bai et al., 2011; Blankertz et al., 2006; Fried, Mukamel, & Kreiman, 2011; Lew et al., 2012; Schneider et al., 2013). Bai et al. (2011) were amongst the first to reliably detect the intention to move before movement onset based on EEG signals in real-time. They demonstrated that voluntary movement could be predicted on average 620 ± 250 milliseconds before its onset. 
 
 ![Figure 2. This picture is adapted from Bai et al., 2011. Here we see an example of an RP and alpha/beta ERD across the motor cortex for a single participant. The left bottom plot shows the RP at electrode Cz. The top left plot shows the development and location of the RP before movement onset (time 0 secs). The bottom right plot shows the alpha/beta ERD in blue followed by and ERS in red at electrode C3 after movement onset (time 0 secs). The top right plot shows the development and location of the ERD prior to movement onset. ](https://drive.google.com/uc?id=1tEyAzZhB3qqqmWgdEUf_shLDEinJCBuQ)
 
-[buffer_bci](github.com/jadref/buffer_bci).  
-[RP](en.wikipedia.org/wiki/Bereitschaftspotential) and 
-[mu-wave](https://en.wikipedia.org/wiki/Mu_wave)
-[EMG](https://en.wikipedia.org/wiki/Electromyography) activity
-[naive-bayes](https://en.wikipedia.org/wiki/Naive_Bayes_classifier) 
+## Public demo
+
+A demo will be developed to educate people the scientific findings on the neural preparatory activity for movement. This demo will consist of a computer game (see Figure 3). In this game, participants try to beat a robot opponent. The game consists of several ‘days’ during which both the participant and the robot can earn money. At the start of each day, a balloon will be displayed. This balloon will grow over time. The bigger the balloon gets, the more money is inside of the balloon. Whoever breaks the balloon first, will get the money. Whoever has the biggest amount of money after a number of days, wins the game.
+
+The robot opponent tries to learn the participant’s behaviour and predict their moves. We envision three versions of this game. In each version, the robot tries to predict the participant’s moves by investigating either their:
+1. Action times
+2. Muscle activity
+3. Brain activity
+Using these three versions, we aim to educate people about the temporal order of events involved in performing a voluntary movement. The 1st version, where the robot makes predictions based on the history of action times, is expected to have the lowest performance. However, it is expected to work significantly above chance level since humans are known to be bad random generators and are usually predictable to some extent in this type of setting. The 2nd version, where predictions are made based on the ongoing muscle activity (measured using EMG), is expected to work best. These predictions are expected to occur very close or at the same time as movement onset because muscle activation is involved in the last stages of action preparation.  The 3rd version, where predictions are made based on brain activity, is expected to perform better than the 1st version (action history) and a little worse than the 2nd version (muscle activation). These predictions are expected to be the earliest of all since brain activity is involved in the first stages of action preparation.  
+
+We believe that this demo will serve as an intuitive and appealing means to explain a neuroscience topic to a general public. Participants get a chance to experience real-time feedback on their brain signals through the predictions of the robot. This demo serves as a thought-provoking means to explain how movement intent travels from the brain to the muscles in order to perform a voluntary movement. Participants might try to outsmart the robot. They might try to perform slow or really fast movements to see if it makes a difference. However, they will learn that movement performance has no effect on the brain signals related to movement intent that is detected in the EEG. Moreover, people may get the feeling that their mind is being read since the robot reacts to their intention to move. 
+
+Through this demo we can also inform the general public about the techniques of EEG and BCI. We can present and show the parts and steps you need to create a BCI: EEG hardware device, EEG acquisition software, a stimulus application, gathering labelled training data, training a classifier, applying a classifier, sending feedback to a player, etc. Each of these parts can be explained in more or less detail, depending on the target audience.
+
+![Figure 3. Schematic illustration of the BCI demo game. The player tries to beat a robot opponent. The game consists of several ‘days’ during which both the player and the robot can earn money. At the start of each day,  a balloon will be displayed. This balloon will grow over time. The bigger the balloon gets, the more money is inside of the balloon. Whoever breaks the balloon first, will get the money. Whoever has the biggest amount of money after a number of days, wins the game.](https://drive.google.com/uc?id=1WdRiS3I-8kO62TT81yUtedwGaNaH3vw-)
+
+## Scientific experiment
+
+In a previous study, we developed a BCI, based on the methods used by Bai et al. (2011), that is able to predict movement intent based on the RP and alpha/beta ERD offline. In this project, we will optimize this BCI in order to perform real-time predictions of movement intent before or at the moment of movement performance. These predictions will be fed back to a person by means of Functional Electrical Stimulation (FES, explained in Section 3.3). In this way, the intended movement is performed whenever a prediction is made. With this setup, we will investigate whether a person is aware (or at what point they can be made aware) of their intention to move when movement preparation is detected in the brain. When participants want to move at the time of the forced movement, we expect to find a clearly visible RP and alpha/beta ERD prior to movement performance. When participants did not want to move at the time of the forced movement, we expect no or a weakly visible RP and alpha/beta ERD. 
+
+In order to investigate the relation between the experience of intending to move and the neural preparation for movement, we will conduct an experiment with 25 healthy participants.  The experiment will consist of two stages and will take approximately 2,5 hours including the set-up of the EEG and FES equipment. Prior to each stage of the experiment, participants will receive identical instructions. We will inform the participants that we are testing a new BCI that attempts to predict the moment at which they intend to move. The main task during the experiment, is to perform a spontaneous and brisk flexion with the wrist of the right arm. Whenever such movement is detected based on their measured muscle activity, the performance of this movement is forced using FES. This means that a movement will always coincide with FES stimulation. The FES stimulation will be set to resemble the intended movement as closely as possible. 
+
+During the first stage of the experiment, the computer will make either random or muscle-based predictions of the participant’s movement intentions. The EEG activity prior to the muscle-triggered movements will be used to train our BCI classifier. During the second stage of the experiment, the computer will make either muscle-based or brain-based predictions of the participant’s movement intentions. The brain-based predictions are generated by our BCI system. Because random-triggered movements are replaced by brain-triggered movements, we expect the frequency at which movements are reported as intended to increase in the second part of the experiment.
+
+We use FES in all conditions (i.e. random-triggered, muscle-triggered and brain-triggered movement) to make sure that all movements are identical. After each movement, participants will be asked to report whether they intended to perform this movement or not. Since all movements are made through FES stimulation, their report cannot be based on the occurrence of the stimulation alone. This setup provides us with a way to compare the ERD and RP signals prior to movements that were reported as intended, unintended and movements they were not sure of. We expect the ERD and RP signatures to be present for intended and not present for unintended movements. 
+
+Based on previous research, we expect the onset of the RP and alpha/beta ERD around 1.5 to 2 secs pior to movement performance (Libet et al., 1983; Pfurtscheller & Aranibar, 1979; Bai et al., 2011). Up to 2 secs prior to movement onset, participants report to be aware of their intention to move when probed (Verbaarschot et al., 2016). Up to 150 msecs prior to movement, participants are able to provide a self-initiated report on the onset of their intention to move. Based on these results, we can envision to following possible scenario’s:
+1. FES trigger is sent before the RP and ERD are visible
+* No visible ERD/RP
+* No visible muscle activity
+* Movement is reported as unintended
+* Movement initiation is attributed to FES
+* Can occur with random FES triggers and brain-based FES triggers (too early)
+2. FES trigger is sent during the early phase of the RP and alpha/beta ERD
+* Visible early ERD/RP
+* Low muscle activity 
+* FES trigger fascilitates the awareness of an intention: movements can be reported either as intended or unintended. 
+* Movement initiation is unclear, most likely attributed to FES.
+* Can occur with random FES triggers and brain-based FES triggers (on time)
+3. FES trigger is sent during the late phase of the RP and alpha/beta ERD
+* Visible ERD/RP
+* Medium muscle activity
+* Movement is reported as intended
+* Movement initiation is unclear
+* Can occur with random FES triggers and brain-based FES triggers (on time)
+4. FES trigger is sent during movement performance
+* Visible ERD/RP
+* High muscle activity
+* Movement is reported as intended
+* Movement initiation is attributed to the participant himself
+* Can occur with random FES triggers, brain-based FES triggers (too late) and muscle-based FES triggers (on time)
+
+# The materials
+
+## Open-source BCI development toolbox
+
+For our experiment and public demo, we will build a scientifically verified Brain-Computer Interfacing (BCI) system that is able to detect movement intent prior to movement performance based on brain signals (specifically the RP and ERD, as described in Section 2.2). A Brain-Computer Interface is a real-time system that can translate brain activity into control signals of external devices (Soekadar, Birbaumer, Slutzky, & Cohen, 2015). Neurophysiological signals from the brain are measured and used to make a direct online connection between the brain and a device such as a computer or a prosthetic device (van Gerven et al., 2009). This system can be used to replace, restore, enhance or improve neurophysiological activity in the brain (Wolpaw & Wolpaw, 2012). 
+
+Both our scientific experiment and public demo will be implemented as extensions to an existing open-source development toolbox. The toolbox that we will build upon is called Buffer BCI. Buffer BCI is a platform independent and language agnostic framework for building BCIs, developed by Dr. Jason Farquhar at the world leading Donders Institute in Nijmegen. The development of the Buffer BCI toolbox started in 2010 by the need for a simple open-source framework that provides the necessary building blocks for a BCI and is open to customization. Buffer BCI is based on a client-server architecture with multiple clients getting and putting data to a central data and events server. The server is based on a fieldtrip buffer specification for data access and storage (see www.fieldtripfoolbox.org). The framework is available for Mac, Linux, Windows and Android. Language bindings are provided for Matlab, Octave, Java, Python, C# and C. For Matlab, Octave, Python, and Java additional signal-analysis, classification and example demonstration BCIs are provided.
+
+The Buffer BCI provides the necessary building blocks to run a BCI:
+•	A server (i.e. the buffer) which serves as a central means of communication between the various clients
+•	A data-acquisition client which interfaces with the hardware to send data to the server
+•	An application client which does something with the received data (for instance, display the current EEG activity on a screen)
+
+Different clients may be written in different programming languages. As a developer, you are free to add whatever client you deem relevant. As a minimum requirement, many of the clients interfacing with the EEG hardware are written in Java. Therefore, a user will need a working Java run-time in order to use these devices (like the Muse or OpenBCI systems). 
+During this project the development of this toolbox will continue. Necessary pipelines will be tested and further improved. We aim for an Android implementation of our game to maximise non-academic use. 
+
+Buffer BCI can be downloaded from [this website](github.com/jadref/buffer_bci).
+
+## EEG
+
+Information processing in the central nervous system occurs, among other things, by electrical activity of the nerve cells. This continuous electrical activity of the brain, which is produced by the brain itself, can be measured and recorded by using electrodes. The result of such a measurement is called an ElectroEncephaloGram (or EEG, in short). In order to record the EEG, a cap (sort of bathing cap) will be put on a person’s head. On this cap a large amount of measuring electrodes will be attached. 
+
+In this project, we make use of the [Biosemi](www.biosemi.com) and [TMSI Mobita] (www.tmsi.com) systems. The Biosemi system is a very accurate and sensitive EEG device that uses conductive gel in order to decrease the resistance between the electrodes and the skin. Unfortunately, the Biosemi system is quite expensive and takes a lot of time to set up properly. For this reason, the Biosemi is an excellent option to use in our scientific experiments, but not for our demo. The Mobita is much less expensive than the Biosemi system, robust to inexperienced users and easy to set-up as it uses water for the connection between electrodes and the users skin. Thus, the Mobita will be used in our public demonstrations. The buffer_bci framework supports other cheap and commercial EEG systems like the [OpenBCI](www.openbci.com) and [Emotiv](www.emotiv.com) allowing users to select the device most suited to their needs and budget.
+
+## FES
+
+In nerve cells, information is coded and transmitted as a series of electrical impulses, called action potentials. These action potentials represent a brief change in a cell’s electric potential, of about 80 to 90 micro Volt. The number of action potentials that occur in a unit of time is proportional to the intensity of the transmitted signal. These action potentials are the reason for a muscle to contract. Through external electrical stimulation, action potentials can be artificially created in a certain group of nerve cells, which results in a controlled muscle contraction. Functional electrical stimulation (in short: FES) is such a stimulation technique.
+
+In this project, we make use of the [MOTIONSTIM 8] (www.medel-hamburg.de). This FES device applies very weak electrical currents through external electrodes that are applied on the skin of the hand and/of arm. These currents cause a short and fast movement of the wrist and hand. The most effective placement of the electrodes will be carefully determined prior to an experiment. After this, the correct level of stimulation will be individually determined. 
+
+# The schedule
+
+## Deliverables
+
+This project will result in 4 deliverables:
+1. A working Brain-Computer Interface application that is designed to detect movement intent in real-time. The software will be added to the Buffer BCI framework by April 1st, 2018. 
+2. We will submit our demo to at least 3 public events. Examples of relevant public events are: the [InScience festival in Nijmegen](www.insciencefestival.nl), [Brain Awareness Week](www.hersenstichting.nl), the [Music Meeting](www.musicmeeting.nl) and [Lowlands Science](www.lowlands.nl).
+3. An abstract, describing our validated Brain-Computer Interface, will be submitted to a scientific conference. With this abstract submission, we will apply for an oral or poster presentation at the conference. Examples of relevant, international and well-known conferences are: the [Society For Neuroscience conference](www.sfn.org), the [Graz Brain-Computer Interface conference](www.tugraz.at/institute/ine/graz-bci-conferences) and the [International Brain-Computer Interface Society meeting](www.bcisociety.org).
+4. An article describing the results of the validation of our Brain-Computer Interface application will be submitted to a scientific journal. The article will be submitted by September 30st, 2018.
+
+## Timeline
+
+The proposed project will take 12 months to complete. We start in October 2017 and finish by September 30st 2018. A schematic timeline of our project is provided in Table 1. A step-by-step planning is provided below. 
+
+![Table 1. Schematic project timeline](https://drive.google.com/uc?id=116OuKMbgX5pX3ZYoFLVxVpt2pvN1PyDyp)
+
+### Step 1: Build non-brain demo game (October 2017 – November 2017)
+
+In this stage we will be developing the demo game as described in Section 2.3. The first design will be using simple graphics only: the balloon will be represented by a circle and there will be no avatar graphics. This first version will be implemented in Matlab. The robot opponent tries to predict the participant’s movements based on their history of action times. Each time a participant could not move due to the robot, the time of the robot action + 2 secs is added to the current history of human action times. This is done in order to approximate the full distribution of human action times (not only the early part). The robot will draw a user-move time (t) from the current empirical distribution of user moves. Subsequently, some interval (for instance 1.5secs) is subtracted from t, in order to schedule the robot move just before the participant move. 
+A behavioural pilot (10 participants) will be performed to confirm that:
+o	movements are performed roughly between 5 and 10 secs after trial start
+o	movements are spontaneous: participants are not performing a stimulus-response task
+o	the game is fun
+o	the game is competitive: participants are trying to beat the computer
+o	the robot predictions are perceived as roughly accurate 
+
+☐ To deliver: a simple working version of the demo game in which the robot opponent predicts the players moves based on their history of action times. 
+
+### Step 2: Gather brain data (November 2017 – December 2017)
+
+An EEG pilot (5 participants) using the simple demo game will be performed to confirm that there is:
+o	A clear RP and alpha/beta ERD in move data: from 2 secs prior to movement until movement onset
+o	No clear RP or alpha/beta ERD in non move data: baseline data (only the fixation cross is visible), pre-movement data (1 secs after the circle is visible until 4 secs prior to movement onset) and post-movement data (2 secs after movement until the end of the trial)
+
+☐ To deliver: an EEG data set of the demo game + ERP and ERD plot of the move and non move data of each participant.
+
+### Step 3: EEG based prediction of movement intent (January 2018 – March 2018)
+
+Develop a full functioning BCI system:
+o	Train separate classifiers offline on move vs. non move data to detect the RP, alpha/beta ERD and EMG onset of individual participants. 
+o	Integrate the classifier output to generate a probabilistic estimate of the participant’s movement intention. Given probabilistic models and assuming (conditional) independence of the information sources this can be done with a simple [naive-bayes style](https://en.wikipedia.org/wiki/Naive_Bayes_classifier) output combination. 
+o	Implement an adaptive threshold for the RP and ERD classifiers in order to cope with train-test-transfer issues. Ideally this threshold should be optimised to hit a target False-positive-rate (FPR).  A simple way to do this is with an adaptive percential-filter (so the threshold is such that, say, 99% of predictions are below the threshold). 
+
+☐ 1st deliverable: A fully functioning version of the game, including all the bits to make the BCI system work, will be uploaded to the buffer-bci framework by April 1st, 2018. In theory, the BCI is able to predict movement intent prior to movement performance. Whether or not this is indeed the case, will be validated during later stages of this project. 
+
+Stage 3b: Set up the scientific experiment + find public events (January 2018 – February 2018)
+
+Improve the current implementation of the experiment based on previous experience. Make sure that:
+o	the expectation effect (CNV) in response to the FES stimuli is not biasing the classifier results
+o	there is sufficient non move data
+
+Decide where we want to demo our game. Decide to which conference we want to submit an abstract.
+
+☐ To deliver: working implementation of the scientific experiment (technical pilot has been done) + list of 3 target public events + one target conference.
+
+### Stage 4: Test the experiment (March 2018 – May 2018)
+
+Test the full experiment with 25 participants. 
+
+☐ To deliver: EEG dataset of 25 participants.
+
+### Stage 4b: Analyse (March 2018 – July 2018)
+
+Analyse the collected data. Analysis is focused on:
+o	intended/self-initiated movements are preceded with a clear RP and alpha/beta ERD
+o	unintended/FES-initiated movements are not preceded with a clear RP and alpha/beta ERD
+o	unclear/unclear movements are potentially preceded with an early RP and alpha/beta ERD
+o	the rate of intended movements is higher in the second stage of the experiment (testing) compared to the first (training)
+
+☐ To deliver: bullet-point style report of the main results of the scientific experiment. 
+
+### Stage 4c: Polishing the demo game (April 2018 – September 2018)
+
+The demo game will be implemented in Unity in order to polish up its appearance. Special attention is paid to the underlying code. The code should be robust, annotated, efficient and fool proof. Include visualizations of the participant’s action distribution and their ERP and ERD signatures. Allow experimenter tunable settings for the EEG based predictions to try and move the relative prediction time. 
+
+☐ 2nd and 3rd deliverable: September 30, 2018, the demo game is submitted (and possible tested at) 3 public events + the scientific research is submitted to a conference + a polished and fool-proof version of the demo game will be uploaded to the buffer-bci framework.  
+
+### Stage 5: Write up results (July 2018 – September 2018)
+
+Write up the results in a scientific paper.
+
+☐ 4th deliverable: the paper is submitted to a scientific journal  by September 30, 2018.
