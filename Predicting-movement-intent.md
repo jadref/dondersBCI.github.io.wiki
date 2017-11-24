@@ -128,6 +128,7 @@ Develop a full functioning BCI system:
 ### Step 3b: Set up the scientific experiment + find public events (January 2018 – February 2018)
 
 Improve the current implementation of the experiment based on previous experience. Make sure that:
+* the real-time classification works for 3 pilot participants
 * the expectation effect (CNV) in response to the FES stimuli is not biasing the classifier results
 * there is sufficient non move data
 
