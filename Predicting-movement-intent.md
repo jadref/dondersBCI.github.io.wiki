@@ -121,6 +121,7 @@ Develop a full functioning BCI system:
 * Train separate classifiers offline on move vs. non move data to detect the RP, alpha/beta ERD and EMG onset of individual participants. 
 * Integrate the classifier output to generate a probabilistic estimate of the participant’s movement intention. Given probabilistic models and assuming (conditional) independence of the information sources this can be done with a simple [naive-bayes style](https://en.wikipedia.org/wiki/Naive_Bayes_classifier) output combination. 
 * Implement an adaptive threshold for the RP and ERD classifiers in order to cope with train-test-transfer issues. Ideally this threshold should be optimised to hit a target False-positive-rate (FPR).  A simple way to do this is with an adaptive percential-filter (so the threshold is such that, say, 99% of predictions are below the threshold). 
+* Intermediate testing of the classifier performance on ourselves (i.e. 3 participants).
 
 ☐ 1st deliverable: A fully functioning version of the game, including all the bits to make the BCI system work, will be uploaded to the buffer-bci framework by April 1st, 2018. In theory, the BCI is able to predict movement intent prior to movement performance. Whether or not this is indeed the case, will be validated during later stages of this project. 
 
@@ -130,7 +131,7 @@ Improve the current implementation of the experiment based on previous experienc
 * the expectation effect (CNV) in response to the FES stimuli is not biasing the classifier results
 * there is sufficient non move data
 
-Decide where we want to demo our game. Decide to which conference we want to submit an abstract.
+Decide where we want to demo our game. The demo's will serve to verify our classifier performance on a large population. Decide to which conference we want to submit an abstract.
 
 ☐ To deliver: working implementation of the scientific experiment (technical pilot has been done) + list of 3 target public events + one target conference.
 
@@ -154,7 +155,7 @@ Analyse the collected data. Analysis is focused on:
 
 The demo game will be implemented in Unity in order to polish up its appearance. Special attention is paid to the underlying code. The code should be robust, annotated, efficient and fool proof. Include visualizations of the participant’s action distribution and their ERP and ERD signatures. Allow experimenter tunable settings for the EEG based predictions to try and move the relative prediction time. 
 
-☐ 2nd and 3rd deliverable: September 30, 2018, the demo game is submitted (and possible tested at) 3 public events + the scientific research is submitted to a conference + a polished and fool-proof version of the demo game will be uploaded to the buffer-bci framework.  
+☐ 2nd and 3rd deliverable: September 30, 2018, the demo game is submitted (and possibly tested at) 3 public events + the scientific research is submitted to a conference + a polished and fool-proof version of the demo game will be uploaded to the buffer-bci framework.  
 
 ### Step 5: Write up results (July 2018 – September 2018)
 
