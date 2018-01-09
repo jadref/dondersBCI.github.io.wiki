@@ -105,7 +105,7 @@ A behavioural pilot (10 participants) will be performed to confirm that:
 * the game is competitive: participants are trying to beat the computer
 * the robot predictions are perceived as roughly accurate 
 
-☐ To deliver: a simple working version of the demo game in which the robot opponent predicts the players moves based on their history of action times. 
+[DONE] To deliver: a simple working version of the demo game in which the robot opponent predicts the players moves based on their history of action times. 
 
 ### Step 2: Gather brain data (November 2017 – December 2017)
 
@@ -113,7 +113,7 @@ An EEG pilot (5 participants) using the simple demo game will be performed to co
 * A clear RP and alpha/beta ERD in move data: from 2 secs prior to movement until movement onset
 * No clear RP or alpha/beta ERD in non move data: baseline data (only the fixation cross is visible), pre-movement data (1 secs after the circle is visible until 4 secs prior to movement onset) and post-movement data (2 secs after movement until the end of the trial)
 
-☐ To deliver: an EEG data set of the demo game + ERP and ERD plot of the move and non move data of each participant.
+[DONE] To deliver: an EEG data set of the demo game + ERP and ERD plot of the move and non move data of each participant.
 
 ### Step 3: EEG based prediction of movement intent (January 2018 – March 2018)
 
