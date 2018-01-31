@@ -53,7 +53,7 @@ We use FES in all conditions (i.e. random-triggered, muscle-triggered and brain-
 
 Based on previous research, we expect the onset of the RP and alpha/beta ERD around 1.5 to 2 secs pior to movement performance (Libet et al., 1983; Pfurtscheller & Aranibar, 1979; Bai et al., 2011). Up to 2 secs prior to movement onset, participants report to be aware of their intention to move when probed (Verbaarschot et al., 2016). Up to 150 msecs prior to movement, participants are able to provide a self-initiated report on the onset of their intention to move. Based on these results, we can envision to following possible scenario’s:
 
-![Figure 4. As output variables in this experiment we will have brain data, muscle activity, and the subjective reports. This figure shows the possible scenarios we envision. The FES triggers (1-5) show the moment a FES stimulation happens in time (msec.) relative to movement onset. The coloured horizontal bars show our 3 output variables and the ranges we envision them to appear relative to movement onset.](https://drive.google.com/file/d/1S5Pc7ll2Imfa89kiFx9qbFFH0E_-3gyr/view?usp=sharing)
+![Figure 4. As output variables in this experiment we will have brain data, muscle activity, and the subjective reports. This figure shows the possible scenarios we envision. The FES triggers (1-5) show the moment a FES stimulation happens in time (msec.) relative to movement onset. The coloured horizontal bars show our 3 output variables and the ranges we envision them to appear relative to movement onset.](https://drive.google.com/uc?id=1S5Pc7ll2Imfa89kiFx9qbFFH0E_-3gyr)
 
 Scenario 1: 
 FES trigger is sent early, before RP and ERD are visible:
