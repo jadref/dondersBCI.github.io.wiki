@@ -52,30 +52,59 @@ During the first stage of the experiment, the computer will make either random o
 We use FES in all conditions (i.e. random-triggered, muscle-triggered and brain-triggered movement) to make sure that all movements are identical. After each movement, participants will be asked to report whether they intended to perform this movement or not. Since all movements are made through FES stimulation, their report cannot be based on the occurrence of the stimulation alone. This setup provides us with a way to compare the ERD and RP signals prior to movements that were reported as intended, unintended and movements they were not sure of. We expect the ERD and RP signatures to be present for intended and not present for unintended movements. 
 
 Based on previous research, we expect the onset of the RP and alpha/beta ERD around 1.5 to 2 secs pior to movement performance (Libet et al., 1983; Pfurtscheller & Aranibar, 1979; Bai et al., 2011). Up to 2 secs prior to movement onset, participants report to be aware of their intention to move when probed (Verbaarschot et al., 2016). Up to 150 msecs prior to movement, participants are able to provide a self-initiated report on the onset of their intention to move. Based on these results, we can envision to following possible scenario’s:
-1. FES trigger is sent before the RP and ERD are visible
-* No visible ERD/RP
-* No visible muscle activity
-* Movement is reported as unintended
-* Movement initiation is attributed to FES
-* Can occur with random FES triggers and brain-based FES triggers (too early)
-2. FES trigger is sent during the early phase of the RP and alpha/beta ERD
-* Visible early ERD/RP
-* Low muscle activity 
-* FES trigger fascilitates the awareness of an intention: movements can be reported either as intended or unintended. 
-* Movement initiation is unclear, most likely attributed to FES.
-* Can occur with random FES triggers and brain-based FES triggers (on time)
-3. FES trigger is sent during the late phase of the RP and alpha/beta ERD
-* Visible ERD/RP
-* Medium muscle activity
-* Movement is reported as intended
-* Movement initiation is unclear
-* Can occur with random FES triggers and brain-based FES triggers (on time)
-4. FES trigger is sent during movement performance
-* Visible ERD/RP
-* High muscle activity
-* Movement is reported as intended
-* Movement initiation is attributed to the participant himself
-* Can occur with random FES triggers, brain-based FES triggers (too late) and muscle-based FES triggers (on time)
+
+![Figure 4. As output variables in this experiment we will have brain data, muscle activity, and the subjective reports. This figure shows the possible scenarios we envision. The FES triggers (1-5) show the moment a FES stimulation happens in time (msec.) relative to movement onset. The coloured horizontal bars show our 3 output variables and the ranges we envision them to appear relative to movement onset.](https://drive.google.com/file/d/1S5Pc7ll2Imfa89kiFx9qbFFH0E_-3gyr/view?usp=sharing)
+
+Scenario 1: 
+FES trigger is sent early, before RP and ERD are visible:
+* We expect there to be no ERD/RP visible.
+* No visible muscle activity.
+* Movement is reported as unintended.
+* Movement initiation is attributed to FES.
+* Can occur with random FES triggers and (too early) brain-based FES triggers.
+
+Scenario 2: 
+FES trigger is sent early, before RP and ERD are visible. The trigger is sent within the range after a point the participant could be aware of intention when probed but no ERD/RP onset is present: 
+* We expect no ERD/RP signal visible. 
+* No visible muscle activity.
+* A person might be aware in this range. There are 3 options for the awareness report:
+  * person was already aware when FES trigger happened 
+  * person became aware because of the FES trigger
+  * person is not aware of their intention to act and FES trigger didn’t do anything
+* Movement can be reported either as intended or unintended.
+* Movement initiation is unclear, most likely attributed to the FES.
+* Can occur with random FES triggers and brain-based FES triggers that are early.
+
+Scenario 3:
+FES trigger is sent after ERD /RP signal is visible. 
+* We expect ERD/RP onset to be visible in the brain. 
+* low muscle activity.
+* A person might be aware in this range. There are 3 options for the awareness report:
+  * Person was already aware when FES trigger happened 
+  * Person became aware because of the FES trigger
+  * Person is not aware of their intention to act and FES trigger didn’t do anything
+* Movement can be reported either as intended or unintended.
+* We expect to see more intended than unintended reports.
+* Movement initiation is unclear.
+* Can occur with random FES triggers and brain-based FES triggers that are on time.
+
+Scenario 4: 
+FES trigger is sent after ERD/RP signal is visible. The participant is generally able to report on their awareness
+* We expect there to be an ERD/RP visible. 
+* There will be muscle activity present. 
+* The movement will be reported as intended. 
+* Movement initiation is attributed to participant himself.
+* Can occur with random FES triggers, brain-based FES triggers and EMG-based FES triggers.
+* Possible report: “I wanted to move, but then it moved for me”
+
+Scenario 5:
+FES trigger is sent after ERD/RP signal is visible, and happens when muscle contraction starts.  
+* We expect there to be an ERD/RP visible.
+* There will be high muscle activity present.
+* The movement will be reported as intended.
+* Movement initiation is attributed to participant himself.
+* Can occur with random FES triggers, brain-based FES triggers and EMG-based FES triggers.
+* Possible report: “I wanted to move, but maybe the FES moved to” 
 
 Both our scientific experiment and public demo will be implemented as extensions to an existing open-source development toolbox. The toolbox that we will build upon is called [Buffer BCI](github.com/jadref/buffer_bci). 
 
