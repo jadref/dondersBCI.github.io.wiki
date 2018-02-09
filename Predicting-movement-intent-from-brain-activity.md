@@ -26,7 +26,7 @@ Both the RP and ERD have been used to predict movement onset on a single trial l
 
 ![Figure 2. This picture is adapted from Bai et al., 2011. Here we see an example of an RP and alpha/beta ERD across the motor cortex for a single participant. The left bottom plot shows the RP at electrode Cz. The top left plot shows the development and location of the RP before movement onset (time 0 secs). The bottom right plot shows the alpha/beta ERD in blue followed by and ERS in red at electrode C3 after movement onset (time 0 secs). The top right plot shows the development and location of the ERD prior to movement onset. ](https://drive.google.com/uc?id=1tEyAzZhB3qqqmWgdEUf_shLDEinJCBuQ)
 
-_Figure 2. This picture is adapted from Bai et al., 2011. Here we see an example of an RP and alpha/beta ERD across the motor cortex for a single participant. The left bottom plot shows the RP at electrode Cz. The top left plot shows the development and location of the RP before movement onset (time 0 secs). The bottom right plot shows the alpha/beta ERD in blue followed by and ERS in red at electrode C3 after movement onset (time 0 secs). The top right plot shows the development and location of the ERD prior to movement onset. _
+_Figure 2. This picture is adapted from Bai et al., 2011. Here we see an example of an RP and alpha/beta ERD across the motor cortex for a single participant. The left bottom plot shows the RP at electrode Cz. The top left plot shows the development and location of the RP before movement onset (time 0 secs). The bottom right plot shows the alpha/beta ERD in blue followed by and ERS in red at electrode C3 after movement onset (time 0 secs). The top right plot shows the development and location of the ERD prior to movement onset._
 
 ## Public demo
 
@@ -131,6 +131,8 @@ This project will result in 4 deliverables:
 The proposed project will take 12 months to complete. We start in October 2017 and finish by September 30st 2018. A schematic timeline of our project is provided in Table 1. A step-by-step planning is provided below. 
 
 ![Table 1. Schematic project timeline](https://drive.google.com/uc?id=16OuKMbgX5pX3ZYoFLVxVpt2pvN1PyDyp)
+
+_Table 1. Schematic project timeline_
 
 ### Step 1: Build non-brain demo game (October 2017 – November 2017)
 
