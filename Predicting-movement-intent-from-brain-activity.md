@@ -174,8 +174,10 @@ Improve the current implementation of the experiment based on previous experienc
 Decide where we want to demo our game. The demo's will serve to verify our classifier performance on a large population. Decide to which conference we want to submit an abstract.
 
 ☐ To deliver: working implementation of the scientific experiment (technical pilot has been done) 
-[DONE] list of 3 target public events: Lowlands Science August 17-19 (proposal submitted), , Who's afraid of neuroscience festival September 18 & InScience November 7-11 (proposal submitted)
-[DONE] one target conference: BCI meeting in Asilomar May 21-25 (accepted) + ASSC in Krakow (abstract submitted)
+
+[DONE] To deliver: list of 3 target public events. We have chosen: Lowlands Science August 17-19 (proposal submitted), Who's afraid of neuroscience festival September 18 & InScience November 7-11 (proposal submitted)
+
+[DONE] To deliver: one target conference. We have chosen two conferences: BCI meeting in Asilomar May 21-25 (accepted) + ASSC in Krakow (abstract submitted)
 
 ### Step 4: Test the experiment (March 2018 – May 2018)
 
