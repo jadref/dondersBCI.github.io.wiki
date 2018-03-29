@@ -209,13 +209,13 @@ Write up the results in a scientific paper.
 
 # Team
 
-[Anne Gerrits] (https://sites.google.com/site/dondersbci/team/anne-gerrits)
+[Anne Gerrits](https://sites.google.com/site/dondersbci/team/anne-gerrits)
 
-[Ceci Verbaarschot] (https://sites.google.com/site/dondersbci/team/ceci-verbaarschot)
+[Ceci Verbaarschot](https://sites.google.com/site/dondersbci/team/ceci-verbaarschot)
 
-[Pim Haselager] (http://www.socsci.ru.nl/haselag/)
+[Pim Haselager](http://www.socsci.ru.nl/haselag/)
 
-[Jason Farquhar] (https://sites.google.com/site/dondersbci/team/jason-farquhar-1)
+[Jason Farquhar](https://sites.google.com/site/dondersbci/team/jason-farquhar-1)
 
 # References
 
