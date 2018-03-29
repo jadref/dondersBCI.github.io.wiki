@@ -162,9 +162,9 @@ Develop a full functioning BCI system:
 * Implement an adaptive threshold for the RP and ERD classifiers in order to cope with train-test-transfer issues. Ideally this threshold should be optimised to hit a target False-positive-rate (FPR).  A simple way to do this is with an adaptive percential-filter (so the threshold is such that, say, 99% of predictions are below the threshold). 
 * Intermediate testing of the classifier performance on ourselves (i.e. 3 participants).
 
-☐ 1st deliverable: A fully functioning version of the game, including all the bits to make the BCI system work, will be uploaded to the buffer-bci framework by April 1st, 2018. In theory, the BCI is able to predict movement intent prior to movement performance. Whether or not this is indeed the case, will be validated during later stages of this project. 
+[DONE] 1st deliverable: A fully functioning version of the game, including all the bits to make the BCI system work, will be uploaded to the buffer-bci framework by April 1st, 2018. In theory, the BCI is able to predict movement intent prior to movement performance. Whether or not this is indeed the case, will be validated during later stages of this project. 
 
-### Step 3b: Set up the scientific experiment + find public events (January 2018 – February 2018)
+### Step 3b: Set up the scientific experiment + find public events (January 2018 – April 2018)
 
 Improve the current implementation of the experiment based on previous experience. Make sure that:
 * the real-time classification works for 3 pilot participants
@@ -179,13 +179,13 @@ Decide where we want to demo our game. The demo's will serve to verify our class
 
 [DONE] To deliver: one target conference. We have chosen two conferences: BCI meeting in Asilomar May 21-25 (accepted) + ASSC in Krakow (abstract submitted)
 
-### Step 4: Test the experiment (March 2018 – May 2018)
+### Step 4: Test the experiment (May 2018 – July 2018)
 
 Test the full experiment with 25 participants. 
 
 ☐ To deliver: EEG dataset of 25 participants.
 
-### Step 4b: Analyse (March 2018 – July 2018)
+### Step 4b: Analyse (March 2018 – September 2018)
 
 Analyse the collected data. Analysis is focused on:
 * intended/self-initiated movements are preceded with a clear RP and alpha/beta ERD
