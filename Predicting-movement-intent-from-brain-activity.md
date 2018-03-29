@@ -207,6 +207,16 @@ Write up the results in a scientific paper.
 
 ☐ 4th deliverable: the paper is submitted to a scientific journal  by September 30, 2018.
 
+# Team
+
+[Anne Gerrits] (https://sites.google.com/site/dondersbci/team/anne-gerrits)
+
+[Ceci Verbaarschot] (https://sites.google.com/site/dondersbci/team/ceci-verbaarschot)
+
+[Pim Haselager] (http://www.socsci.ru.nl/haselag/)
+
+[Jason Farquhar] (https://sites.google.com/site/dondersbci/team/jason-farquhar-1)
+
 # References
 
 Bai, O., Mari, Z., Vorbach, S., & Hallett, M. (2005). Asymmetric spatiotemporal patterns of event-related 	desynchronization preceding voluntary sequential finger movements: a high-resolution EEG study. Clinical Neurophysiology, 116(5), 1213–1221. http://doi.org/10.1016/j.clinph.2005.01.006
