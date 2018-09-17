@@ -124,11 +124,11 @@ This project will result in 4 deliverables:
 1. A working Brain-Computer Interface application that is designed to detect movement intent in real-time. The software will be added to the Buffer BCI framework by April 1st, 2018. 
 2. We will submit our demo to at least 3 public events. Examples of relevant public events are: the [InScience festival in Nijmegen](www.insciencefestival.nl), [Brain Awareness Week](www.hersenstichting.nl), the [Music Meeting](www.musicmeeting.nl) and [Lowlands Science](www.lowlands.nl).
 3. An abstract, describing our validated Brain-Computer Interface, will be submitted to a scientific conference. With this abstract submission, we will apply for an oral or poster presentation at the conference. Examples of relevant, international and well-known conferences are: the [Society For Neuroscience conference](www.sfn.org), the [Graz Brain-Computer Interface conference](www.tugraz.at/institute/ine/graz-bci-conferences) and the [International Brain-Computer Interface Society meeting](www.bcisociety.org).
-4. An article describing the results of the validation of our Brain-Computer Interface application will be submitted to a scientific journal. The article will be submitted by September 30st, 2018.
+4. An article describing the results of the validation of our Brain-Computer Interface application will be submitted to a scientific journal. The article will be submitted by January 31st, 2019.
 
 ## Timeline
 
-The proposed project will take 12 months to complete. We start in October 2017 and finish by September 30st 2018. A schematic timeline of our project is provided in Table 1. A step-by-step planning is provided below. 
+The proposed project would originally take 12 months to complete. We started in October 2017 and should have finished by September 30st 2018. However, due to some unfortunate circumstances, the project is delayed and will be finished by January 31st, 2019. A schematic timeline of our project is provided in Table 1. A step-by-step planning is provided below. 
 
 ![Table 1. Schematic project timeline](https://drive.google.com/uc?id=16OuKMbgX5pX3ZYoFLVxVpt2pvN1PyDyp)
 
@@ -173,19 +173,19 @@ Improve the current implementation of the experiment based on previous experienc
 
 Decide where we want to demo our game. The demo's will serve to verify our classifier performance on a large population. Decide to which conference we want to submit an abstract.
 
-☐ To deliver: working implementation of the scientific experiment (technical pilot has been done) 
+[DONE]: working implementation of the scientific experiment 
 
-[DONE] To deliver: list of 3 target public events. We have chosen: Lowlands Science August 17-19 (proposal submitted), Who's afraid of neuroscience festival September 18 & InScience November 7-11 (proposal submitted)
+[DONE] To deliver: list of 3 target public events. We have chosen: Lowlands Science August 17-19 (proposal submitted, but rejected), Nijmeegse Zomerfeesten (submitted, accepted and done on July 15th) & InScience November 7-11 (proposal submitted and accepted)
 
-[DONE] To deliver: one target conference. We have chosen two conferences: BCI meeting in Asilomar May 21-25 (accepted) + ASSC in Krakow (abstract submitted)
+[DONE] To deliver: one target conference. We have chosen two conferences: BCI meeting in Asilomar May 21-25 (accepted for poster presentation, done) + ASSC in Krakow (accepted for poster presentation, done)
 
-### Step 4: Test the experiment (May 2018 – July 2018)
+### Step 4: Test the experiment (during InScience in November 2018)
 
-Test the full experiment with 25 participants. 
+Test the full experiment with 50 participants. 
 
-☐ To deliver: EEG dataset of 25 participants.
+☐ To deliver: EEG dataset of 50 participants.
 
-### Step 4b: Analyse (March 2018 – September 2018)
+### Step 4b: Analyse (November - December 2018)
 
 Analyse the collected data. Analysis is focused on:
 * intended/self-initiated movements are preceded with a clear RP and alpha/beta ERD
@@ -195,17 +195,17 @@ Analyse the collected data. Analysis is focused on:
 
 ☐ To deliver: bullet-point style report of the main results of the scientific experiment. 
 
-### Step 4c: Polishing the demo game (April 2018 – September 2018)
+### Step 4c: Polishing the demo game (July 2018 – January 2019)
 
 The demo game will be implemented in Unity in order to polish up its appearance. Special attention is paid to the underlying code. The code should be robust, annotated, efficient and fool proof. Include visualizations of the participant’s action distribution and their ERP and ERD signatures. Allow experimenter tunable settings for the EEG based predictions to try and move the relative prediction time. 
 
-☐ 2nd and 3rd deliverable: September 30, 2018, the demo game is submitted (and possibly tested at) 3 public events + the scientific research is submitted to a conference + a polished and fool-proof version of the demo game will be uploaded to the buffer-bci framework.  
+☐ 2nd and 3rd deliverable: January 31st, 2019, the demo game is submitted (and possibly tested at) 3 public events + the scientific research is submitted to a conference + a polished and fool-proof version of the demo game will be uploaded to the buffer-bci framework.  
 
-### Step 5: Write up results (July 2018 – September 2018)
+### Step 5: Write up results (December 2018 – January 2019)
 
 Write up the results in a scientific paper.
 
-☐ 4th deliverable: the paper is submitted to a scientific journal  by September 30, 2018.
+☐ 4th deliverable: the paper is submitted to a scientific journal  by January 31st, 2019.
 
 # Team
 
@@ -216,6 +216,8 @@ Write up the results in a scientific paper.
 [Pim Haselager](http://www.socsci.ru.nl/haselag/)
 
 [Jason Farquhar](https://sites.google.com/site/dondersbci/team/jason-farquhar-1)
+
+Djamari Oetringer (student-assistent)
 
 # References
 
