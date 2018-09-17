@@ -130,7 +130,7 @@ This project will result in 4 deliverables:
 
 The proposed project would originally take 12 months to complete. We started in October 2017 and should have finished by September 30st 2018. However, due to some unfortunate circumstances, the project is delayed and will be finished by January 31st, 2019. A schematic timeline of our project is provided in Table 1. A step-by-step planning is provided below. 
 
-![Table 1. Schematic project timeline](https://drive.google.com/uc?id=16OuKMbgX5pX3ZYoFLVxVpt2pvN1PyDyp)
+![Table 1. Schematic project timeline](https://drive.google.com/uc?id=12kF6zAPWKmQcNVo6YHFRztjXsG0JRlfg)
 
 _Table 1. Schematic project timeline_
 
