@@ -30,7 +30,7 @@ _Figure 2. This picture is adapted from Bai et al., 2011. Here we see an example
 
 ## Public demo
 
-A demo will be developed to educate people the scientific findings on the neural preparatory activity for movement. This demo will consist of a computer game (see Figure 3). In this game, participants try to beat the computer. The game consists of several rounds during which both the participant and the computer can gather virtual green slime. At the start of each round, an empty bucket is displayed. This bucket will be filled with green slime over time. The participant and computer can flip over the bucket and empty its contents onto their opponent any time they want by pressing the big red button next to them. Whoever flips the bucket first, will get points for the amount of slime they threw over their opponent. Whoever has gathered the biggest amount of slime after a number of rounds, wins the game.
+A demo will be developed to educate people the scientific findings on the neural preparatory activity for movement. This demo will consist of a computer game called "Flip-that-Bucket" (see Figure 3). In this game, participants try to beat the computer. The game consists of several rounds during which both the participant and the computer can gather virtual green slime. At the start of each round, an empty bucket is displayed. This bucket will be filled with green slime over time. The participant and computer can flip over the bucket and empty its contents onto their opponent any time they want by pressing the big red button next to them. Whoever flips the bucket first, will get points for the amount of slime they threw over their opponent. Whoever has gathered the biggest amount of slime after a number of rounds, wins the game.
 
 The computer tries to learn the participant’s behaviour and predict their moves. We envision three versions of this game. In each version, the computer tries to predict the participant’s moves by investigating either their:
 1. Action times
@@ -43,7 +43,7 @@ We believe that this demo will serve as an intuitive and appealing means to expl
 
 Through this demo we can also inform the general public about the techniques of EEG and BCI. We can present and show the parts and steps you need to create a BCI: EEG hardware device, EEG acquisition software, a stimulus application, gathering labelled training data, training a classifier, applying a classifier, sending feedback to a player, etc. Each of these parts can be explained in more or less detail, depending on the target audience.
 
-![Figure 3. Schematic illustration of the BCI game. In this game, the human scientist (the player) will try to beat their robot opponent. Both the scientist and robot aim to gather as much of the virtual green slime as possible and throw it over their opponent by pressing the big red button next to them. The bucket can flip only one time each round, so the player needs to be careful and act before the robot does. However, the robot is sneaky and tries to predict when the player will act using their ongoing EEG activity. Whoever threw the biggest amount of slime over their opponent at the end of the game, wins the game.](https://drive.google.com/uc?id=1Y2okiADZy2CY6YFwVaapn9ybc5AJD1Tk)
+![Figure 3. Schematic illustration of Flip-that-Bucket. In this game, the human scientist (the player) will try to beat their robot opponent. Both the scientist and robot aim to gather as much of the virtual green slime as possible and throw it over their opponent by pressing the big red button next to them. The bucket can flip only one time each round, so the player needs to be careful and act before the robot does. However, the robot is sneaky and tries to predict when the player will act using their ongoing EEG activity. Whoever threw the biggest amount of slime over their opponent at the end of the game, wins the game.](https://drive.google.com/uc?id=1Y2okiADZy2CY6YFwVaapn9ybc5AJD1Tk)
 
 _Figure 3. Schematic illustration of the BCI demo game. In this game, the human scientist (the player) will try to beat their robot opponent. Both the scientist and robot aim to gather as much of the virtual green slime as possible and throw it over their opponent by pressing the big red button next to them. The bucket can flip only one time each round, so the player needs to be careful and act before the robot does. However, the robot is sneaky and tries to predict when the player will act using their ongoing EEG activity. Whoever threw the biggest amount of slime over their opponent at the end of the game, wins the game._
 
@@ -185,7 +185,7 @@ Decide where we want to demo our game. The demo's will serve to verify our class
 
 Test the full experiment with 50 participants. 
 
-☐ To deliver: EEG dataset of 50 participants.
+[DONE] To deliver: EEG dataset of 50 participants.
 
 ### Step 4b: Analyse (November - December 2018)
 
@@ -195,19 +195,19 @@ Analyse the collected data. Analysis is focused on:
 * unclear/unclear movements are potentially preceded with an early RP and alpha/beta ERD
 * the rate of intended movements is higher in the second stage of the experiment (testing) compared to the first (training)
 
-☐ To deliver: bullet-point style report of the main results of the scientific experiment. 
+[DONE] To deliver: bullet-point style report of the main results of the scientific experiment. 
 
 ### Step 4c: Polishing the demo game (July 2018 – January 2019)
 
 The demo game will be implemented in Unity in order to polish up its appearance. Special attention is paid to the underlying code. The code should be robust, annotated, efficient and fool proof. Include visualizations of the participant’s action distribution and their ERP and ERD signatures. Allow experimenter tunable settings for the EEG based predictions to try and move the relative prediction time. 
 
-☐ 2nd and 3rd deliverable: January 31st, 2019, the demo game is submitted (and possibly tested at) 3 public events + the scientific research is submitted to a conference + a polished and fool-proof version of the demo game will be uploaded to the buffer-bci framework.  
+[DONE] 2nd and 3rd deliverable: January 31st, 2019, the demo game is submitted (and possibly tested at) 3 public events + the scientific research is submitted to a conference + a polished and fool-proof version of the demo game will be uploaded to the buffer-bci framework.  
 
 ### Step 5: Write up results (December 2018 – January 2019)
 
 Write up the results in a scientific paper.
 
-☐ 4th deliverable: the paper is submitted to a scientific journal  by January 31st, 2019.
+[DONE] 4th deliverable: the paper is submitted to a scientific journal  by January 31st, 2019.
 
 # Team
 
